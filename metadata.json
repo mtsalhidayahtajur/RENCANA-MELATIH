@@ -1,0 +1,6 @@
+{
+  "name": "Rencana Melatih — Pusdiklatcab Kabupaten Bogor",
+  "description": "Aplikasi penyusunan, pratinjau cetak A4, dan arsip digital Rencana Melatih Pelatih Pembina Pramuka Pusdiklatcab Kabupaten Bogor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
